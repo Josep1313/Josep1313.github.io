@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JosepInfo - Manteniment Tècnic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-top">
+            <div class="logo">
+                <img src="logo.png" width="250" alt="Logotip" class="logo">
+            </div>
+            <div class="company-info">
+                <p>Carrer Passatge de Bacardí, 1, Barcelona</p>
+                <p>NIF: B64123254 | Tel: 935638173</p>
+                <p>Email: <a href="mailto:suport@josaec.com">suport@josaec.com</a></p>
+            </div>
+        </div>
+        
+        <nav>
+            <ul>
+                <li><a href="#">Inici</a></li>
+                <li><a href="#">Tarifes</a></li>
+                <li><a href="#">Qui som</a></li>
+                <li><a href="#">Contacte</a></li>
+                <li><a href="#formulari" class="btn-nav">Envia la teva incidència</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="formulari">
+            <h2>Envia la teva incidència</h2>
+            <p>Si us plau, omple tots els camps per rebre assistència tècnica.</p>
+
+            <form action="#" method="post">
+                
+                <fieldset>
+                    <legend>Dades del Client</legend>
+                    <div class="form-group">
+                        <label for="nom">Nom complet:</label>
+                        <input type="text" id="nom" name="nom" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="correu">Correu electrònic:</label>
+                        <input type="email" id="correu" name="correu" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefon">Telèfon:</label>
+                        <input type="tel" id="telefon" name="telefon" required>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Identificació de l'Equip</legend>
+                    <div class="form-group">
+                        <label for="marca">Marca/Model:</label>
+                        <input type="text" id="marca" name="marca" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="so">Sistema Operatiu:</label>
+                        <select id="so" name="so" required>
+                            <option value="windows">Windows</option>
+                            <option value="linux">Linux</option>
+                            <option value="macos">macOS</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Tipus d'equip:</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="tipus" value="sobretaula" required> Sobretaula</label>
+                            <label><input type="radio" name="tipus" value="portatil"> Portàtil</label>
+                            <label><input type="radio" name="tipus" value="servidor"> Servidor</label>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Components afectats (selecció múltiple)</legend>
+                    <div class="checkbox-grid">
+                        <label><input type="checkbox" name="comp" value="disc"> Disc dur</label>
+                        <label><input type="checkbox" name="comp" value="ram"> Memòria RAM</label>
+                        <label><input type="checkbox" name="comp" value="cpu"> CPU</label>
+                        <label><input type="checkbox" name="comp" value="font"> Font d'alimentació</label>
+                        <label><input type="checkbox" name="comp" value="placa"> Placa Base</label>
+                        <label><input type="checkbox" name="comp" value="altres"> Altres</label>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Descripció de l'Avaria</legend>
+                    <div class="form-group">
+                        <label for="simptomes">Símptomes (què fa l'equip?):</label>
+                        <textarea id="simptomes" name="simptomes" rows="3" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="senyals">Senyals acústics o missatges d'error:</label>
+                        <input type="text" id="senyals" name="senyals" placeholder="Beeps o text a la pantalla">
+                    </div>
+                    <div class="form-group">
+                        <label for="darrera-accio">Darrera acció realitzada abans de l'error:</label>
+                        <input type="text" id="darrera-accio" name="darrera-accio">
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Urgència</legend>
+                    <select id="urgencia" name="urgencia" required>
+                        <option value="baixa">Baixa</option>
+                        <option value="mitjana">Mitjana</option>
+                        <option value="alta">Alta (Crítica)</option>
+                    </select>
+                </fieldset>
+
+                <button type="submit" class="btn-submit">Enviar Incidència</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="social-sim">
+                <p>Segueix-nos:</p>
+                <div class="icons">
+                    <span><img src="https://images.template.net/441848/Bold-WhatsApp-Clipart-edit-online.png"width="30"> </span><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png"width="30"> <span><img src="https://i0.wp.com/icdigitalagency.com/wp-content/uploads/2023/11/sl_z_072523_61700_09.jpg?fit=%2C&ssl=1"width="30"></span> <span><img src="https://www.160world.com/wp-content/uploads/2014/09/telegram.png"width="30"></span>
+                </div>
+            </div>
+            <div class="footer-links">
+                <a href="#">Política de Privacitat</a> | <a href="#">Avís Legal</a>
+            </div>
+            <div class="hours">
+                <p><strong>Horari d'atenció:</strong> Dilluns a Divendres de 9:00h a 18:00h</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 JosepInfo. Tots els drets reservats.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
